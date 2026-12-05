@@ -68,3 +68,11 @@ void Example(void)
   HandleText(Context, (const char *)u8"یکအမည်မရှိیک", KBTS_LANGUAGE_ARABIC);
 }
 ```
+
+
+## Citation
+If you use this implementation in your publication, please cite our paper.
+## Reproducibility
+Results are sensitive to hardware, dataset versions and random seeds.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
