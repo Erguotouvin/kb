@@ -76,3 +76,18 @@ If you use this implementation in your publication, please cite our paper.
 Results are sensitive to hardware, dataset versions and random seeds.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## 🤝 Contributing
+Read contribution guide before submitting PR. Search to avoid duplicate issues.
+## 💬 Support
+- Bug report: https://github.com/Erguotouvin/kb/issues
+- General discussion: https://github.com/Erguotouvin/kb/discussions
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=Erguotouvin/kb&type=Date)](https://star-history.com/#Erguotouvin/kb&Date)
+## 🙏 Acknowledgements
+Thanks to all contributors and dependencies.
+## ⚠️ Disclaimer
+For research purpose only. Users must comply with applicable laws.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © Erguotouvin
